@@ -3,17 +3,400 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="SnapVerto translates text from your screen or camera on Android.">
-    <title>SnapVerto – Screen and Camera Translator</title>
+    <title>SnapVerto – Photo &amp; Screen Text Translator for Android</title>
+    <meta id="meta-description" name="description" content="SnapVerto translates text from photos and screen captures on Android. Take a photo or capture your screen, select the text, and read the translation on your device.">
+    <link id="canonical-url" rel="canonical" href="https://piotrse.github.io/snapverto/">
+    <link rel="alternate" hreflang="en" href="https://piotrse.github.io/snapverto/">
+    <link rel="alternate" hreflang="pl" href="https://piotrse.github.io/snapverto/?lang=pl">
+    <link rel="alternate" hreflang="x-default" href="https://piotrse.github.io/snapverto/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#050e21">
     <link rel="icon" href="icon.png" type="image/png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="apple-touch-icon" href="icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SnapVerto">
+    <meta id="og-title" property="og:title" content="SnapVerto – Photo &amp; Screen Text Translator for Android">
+    <meta id="og-description" property="og:description" content="SnapVerto translates text from photos and screen captures on Android. Take a photo or capture your screen, select the text, and read the translation on your device.">
+    <meta id="og-url" property="og:url" content="https://piotrse.github.io/snapverto/">
+    <meta id="og-locale" property="og:locale" content="en_US">
+    <meta property="og:image" content="https://piotrse.github.io/snapverto/icon.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="SnapVerto app icon">
+    <meta name="twitter:card" content="summary">
+    <meta id="twitter-title" name="twitter:title" content="SnapVerto – Photo &amp; Screen Text Translator for Android">
+    <meta id="twitter-description" name="twitter:description" content="SnapVerto translates text from photos and screen captures on Android. Take a photo or capture your screen, select the text, and read the translation on your device.">
+    <meta name="twitter:image" content="https://piotrse.github.io/snapverto/icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="promo.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "SnapVerto",
+      "operatingSystem": "Android",
+      "applicationCategory": "UtilitiesApplication",
+      "description": "SnapVerto translates text from photos and screen captures on Android. It uses Google ML Kit to recognise text, detect its language and translate it on the device.",
+      "url": "https://piotrse.github.io/snapverto/",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.devtrollo.snapverto",
+      "image": "https://piotrse.github.io/snapverto/icon.png",
+      "inLanguage": ["en", "pl"],
+      "author": {"@type": "Person", "name": "Piotr Serafin", "alternateName": "DevTrollo"},
+      "featureList": [
+        "Translate text from a photo",
+        "Translate text from a screen capture",
+        "Select the area of the screen to read",
+        "Automatic language detection",
+        "Translation with Google ML Kit on the device",
+        "Copy the translation to the clipboard",
+        "No account required"
+      ]
+    }
+    </script>
+    <script src="lang.js" defer></script>
 </head>
 <body class="home">
-    <main>
-        <img class="app-icon" src="icon.png" width="80" height="80" alt="">
-        <h1>SnapVerto</h1>
-        <p>Translate text from your screen or camera on Android. Select an area of the screen or take a photo, and SnapVerto reads and translates the text on your device.</p>
-        <p><a href="privacy.html">Privacy Policy</a></p>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav">
+            <a class="brand" href="#top" data-i18n-aria-label="brand.home" aria-label="SnapVerto – back to top">
+                <img class="brand-icon" src="icon.png" alt="" width="38" height="38" decoding="async">
+                <span class="brand-name">Snap<span>Verto</span></span>
+            </a>
+            <nav class="nav-links" data-i18n-aria-label="nav.aria" aria-label="Main navigation">
+                <a href="#uses" data-i18n="nav.uses">Use cases</a>
+                <a href="#how" data-i18n="nav.how">How it works</a>
+                <a href="#features" data-i18n="nav.features">Features</a>
+                <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+                <a href="#faq" data-i18n="nav.faq">FAQ</a>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switch" role="group" data-i18n-aria-label="nav.langLabel" aria-label="Language selection">
+                    <button type="button" class="lang-btn" data-set-lang="pl" aria-pressed="false" title="Polski" aria-label="PL – Polski">PL</button>
+                    <button type="button" class="lang-btn is-active" data-set-lang="en" aria-pressed="true" title="English" aria-label="EN – English">EN</button>
+                </div>
+                <a class="btn-play compact nav-play" href="https://play.google.com/store/apps/details?id=com.devtrollo.snapverto" target="_blank" rel="noopener noreferrer" aria-label="SnapVerto on Google Play">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.9l11.02-6.86a1.05 1.05 0 0 0 0-1.8L9.56 4.24A1.05 1.05 0 0 0 8 5.14Z" fill="currentColor"/></svg>
+                    <span class="play-label"><small data-i18n="play.get">Get it on</small><strong>Google Play</strong></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <section class="hero" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Android · Photo &amp; screen translation</span></p>
+                    <h1><span data-i18n="hero.title1">Translate what you see.</span> <span class="grad" data-i18n="hero.title2">Read it in your language.</span></h1>
+                    <p class="lead" data-i18n="hero.lead">SnapVerto translates text from photos and screen captures in many languages. Take a photo of a book page or capture text from an app screen to read it without retyping. Select an area of the screen or take a photo, and SnapVerto reads and translates the text on your device.</p>
+                    <div class="hero-actions">
+                        <a class="btn-play large" href="https://play.google.com/store/apps/details?id=com.devtrollo.snapverto" target="_blank" rel="noopener noreferrer">
+                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.9l11.02-6.86a1.05 1.05 0 0 0 0-1.8L9.56 4.24A1.05 1.05 0 0 0 8 5.14Z" fill="currentColor"/></svg>
+                            <span class="play-label"><small data-i18n="play.get">Get it on</small><strong>Google Play</strong></span>
+                        </a>
+                        <a class="btn-ghost" href="#how"><span data-i18n="hero.secondary">See how it works</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                        </a>
+                    </div>
+                    <p class="micro" data-i18n="hero.micro">Android app · No account required · May show ads</p>
+                </div>
+
+                <figure class="hero-visual">
+                    <div class="hero-halo" aria-hidden="true"></div>
+                    <div class="demo-stack" aria-hidden="true">
+                        <div class="demo-phone">
+                            <div class="demo-screen">
+                                <div class="demo-topbar">
+                                    <img src="icon.png" alt="" width="26" height="26" decoding="async">
+                                    <span class="demo-appname">SnapVerto</span>
+                                    <span class="demo-mode" data-i18n="demo.photo">Photo</span>
+                                </div>
+                                <div class="demo-photo">
+                                    <p class="demo-photo-title">MENÚ DEL DÍA</p>
+                                    <span class="demo-photo-line"></span>
+                                    <span class="demo-photo-line short"></span>
+                                    <span class="demo-photo-line"></span>
+                                    <span class="demo-photo-line shorter"></span>
+                                    <span class="demo-scan"></span>
+                                </div>
+                                <div class="demo-result">
+                                    <span class="demo-result-label" data-i18n="demo.translation">Translation</span>
+                                    <p data-i18n="demo.menuResult">Menu of the day</p>
+                                    <span class="demo-copy" data-i18n="demo.copy">Copy</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="demo-side">
+                            <span class="demo-side-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5h4M10.5 18.5h3"/></svg>
+                            </span>
+                            <span class="demo-side-label" data-i18n="demo.screenLabel">Screen text</span>
+                            <p class="demo-side-original">Actualización disponible</p>
+                            <p class="demo-side-result" data-i18n="demo.updateResult">Update available</p>
+                        </div>
+                        <div class="demo-chip">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg>
+                            <span data-i18n="demo.chip">Photo → text</span>
+                        </div>
+                    </div>
+                    <figcaption class="demo-caption" data-i18n="demo.caption">Illustrative example of the translation flow. The app interface may differ.</figcaption>
+                </figure>
+            </div>
+
+            <div class="container hero-trust">
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg><span data-i18n="trust.photo">Photo translation</span></span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5h4M10.5 18.5h3"/></svg><span data-i18n="trust.screen">Screen translation</span></span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5 4 5.7v5.1c0 4.7 3.2 9.1 8 10.7 4.8-1.6 8-6 8-10.7V5.7L12 2.5Zm3.7 7.1-4.2 4.2a1 1 0 0 1-1.4 0l-2-2 1.4-1.4 1.3 1.3 3.5-3.5 1.4 1.4Z"/></svg><span data-i18n="trust.mlkit">Google ML Kit on device</span></span>
+                <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span data-i18n="trust.copy">Copy to clipboard</span></span>
+            </div>
+        </section>
+
+        <section class="section section-light" id="uses">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker" data-i18n="uses.eyebrow">Use cases</p>
+                        <h2 data-i18n="uses.title">Two ways to translate what is in front of you.</h2>
+                    </div>
+                    <p class="section-intro" data-i18n="uses.lead">Use SnapVerto on a photo you take, or on text captured from your phone screen. Both flows use Google ML Kit to recognise and translate text on your device.</p>
+                </div>
+
+                <div class="use-grid">
+                    <article class="use-card">
+                        <div class="use-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg>
+                        </div>
+                        <p class="card-kicker" data-i18n="uses.photoKicker">From a photo</p>
+                        <h3 data-i18n="uses.photoTitle">Translate a menu, a book page or a sign</h3>
+                        <p data-i18n="uses.photoDesc">Point the camera at a restaurant menu, a page in a book or a notice on a board. Take the photo, and SnapVerto reads the text and translates it on your device.</p>
+                        <ul class="feature-tags">
+                            <li data-i18n="uses.photoTag1">Restaurant menu</li>
+                            <li data-i18n="uses.photoTag2">Book page</li>
+                            <li data-i18n="uses.photoTag3">Sign or board</li>
+                        </ul>
+                    </article>
+
+                    <article class="use-card">
+                        <div class="use-icon use-icon-teal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5h4M10.5 18.5h3"/><path d="M9 9h6M9 12.5h6M9 16h3.5"/></svg>
+                        </div>
+                        <p class="card-kicker" data-i18n="uses.screenKicker">From your screen</p>
+                        <h3 data-i18n="uses.screenTitle">Translate text on your phone screen</h3>
+                        <p data-i18n="uses.screenDesc">Start a screen capture and approve Android’s screen-sharing prompt. Select the area with the text — for example a message in a foreign-language app — and read the translation.</p>
+                        <ul class="feature-tags">
+                            <li data-i18n="uses.screenTag1">Messages in apps</li>
+                            <li data-i18n="uses.screenTag2">Screen captures</li>
+                            <li data-i18n="uses.screenTag3">On-screen text</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <p class="use-note" data-i18n="uses.note">Translation runs on your device using Google ML Kit. A language model may be downloaded from Google when it is needed.</p>
+            </div>
+        </section>
+
+        <section class="section section-white" id="how">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker" data-i18n="how.eyebrow">How it works</p>
+                        <h2 data-i18n="how.title">From a photo or screen to a translation.</h2>
+                    </div>
+                    <p class="section-intro" data-i18n="how.lead">Three short steps. The exact screen may vary with your Android version and the app you are translating.</p>
+                </div>
+
+                <ol class="steps-grid">
+                    <li class="step">
+                        <span class="step-num">01</span>
+                        <h3 data-i18n="how.step1Title">Take a photo or capture your screen</h3>
+                        <p data-i18n="how.step1Desc">Use the camera to photograph text, or start a screen capture and approve Android’s screen-sharing prompt.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">02</span>
+                        <h3 data-i18n="how.step2Title">Frame or select the text</h3>
+                        <p data-i18n="how.step2Desc">Keep the text in the camera frame, or select the area on the captured screen that you want to read.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">03</span>
+                        <h3 data-i18n="how.step3Title">Read and copy the translation</h3>
+                        <p data-i18n="how.step3Desc">SnapVerto recognises the text, detects the language and translates it on your device. Tap Copy to put the translation on the Android clipboard.</p>
+                    </li>
+                </ol>
+
+                <p class="step-note" data-i18n="how.note">A translation model may be downloaded from Google when a language needs it. Google ML Kit may also contact Google for updates or device compatibility information and send usage and performance metrics.</p>
+            </div>
+        </section>
+
+        <section class="section section-light" id="features">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker" data-i18n="features.eyebrow">Features</p>
+                        <h2 data-i18n="features.title">A focused translator for photos and screens.</h2>
+                    </div>
+                    <p class="section-intro" data-i18n="features.lead">The tools behind SnapVerto’s photo and screen translation, in one simple app.</p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <span class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg>
+                        </span>
+                        <h3 data-i18n="features.photoTitle">Photo input</h3>
+                        <p data-i18n="features.photoDesc">Use the camera preview and take a photo of the text you want to read.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon feature-icon-teal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10 5h4M10.5 18.5h3"/></svg>
+                        </span>
+                        <h3 data-i18n="features.screenTitle">Screen capture</h3>
+                        <p data-i18n="features.screenDesc">Capture your phone screen after approving Android’s screen-sharing prompt.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4h16v16H4V4Z"/><path d="M8 8h8v8H8V8Z"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+                        </span>
+                        <h3 data-i18n="features.selectTitle">Text area selection</h3>
+                        <p data-i18n="features.selectDesc">Select the part of the screen capture that contains the text to read.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon feature-icon-teal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h8M8 3v2c0 4.5-2.2 7.5-5 9"/><path d="M5 9c1.2 2.4 3.2 4.4 6 5.5"/><path d="m13 21 4-11 4 11M14.5 17h5"/></svg>
+                        </span>
+                        <h3 data-i18n="features.langTitle">Language detection</h3>
+                        <p data-i18n="features.langDesc">Google ML Kit detects the language of the recognised text.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5 4 5.7v5.1c0 4.7 3.2 9.1 8 10.7 4.8-1.6 8-6 8-10.7V5.7L12 2.5Z"/><path d="m8.6 12.1 2.3 2.3 4.5-4.5"/></svg>
+                        </span>
+                        <h3 data-i18n="features.ondeviceTitle">On-device translation</h3>
+                        <p data-i18n="features.ondeviceDesc">Google ML Kit translates the text on your device during processing.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <span class="feature-icon feature-icon-teal">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+                        </span>
+                        <h3 data-i18n="features.copyTitle">Clipboard copy</h3>
+                        <p data-i18n="features.copyDesc">Copy the translation and paste it into another app.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="privacy" id="privacy">
+            <div class="container privacy-grid">
+                <div>
+                    <p class="kicker kicker-light" data-i18n="privacy.eyebrow">Privacy</p>
+                    <h2 data-i18n="privacy.title">Your captures stay on your device.</h2>
+                    <p class="privacy-lead" data-i18n="privacy.lead">SnapVerto uses Google ML Kit to recognise and translate text on your device. According to the privacy policy, screen captures, photos, recognised text and translations are not sent to the developer, Google’s servers or the advertising SDK during this processing.</p>
+                    <a class="text-link" href="privacy.html" data-i18n="privacy.link">Read the privacy policy</a>
+                    <p class="small-note" data-i18n="privacy.note">The full privacy policy is available in English.</p>
+                </div>
+                <div class="privacy-card">
+                    <ul class="privacy-list">
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="privacy.point1">No account required</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="privacy.point2">Captures and translations are processed on your device</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="privacy.point3">A translation model may be downloaded from Google when needed</span></li>
+                        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12 4.5 4.5L19 7"/></svg><span data-i18n="privacy.point4">Ads may be shown through Google AdMob</span></li>
+                    </ul>
+                    <p class="privacy-note" data-i18n="privacy.note2">The privacy policy explains how Google services, advertising and downloaded models are handled.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-white" id="faq">
+            <div class="container faq-wrap">
+                <div class="faq-intro">
+                    <p class="kicker" data-i18n="faq.eyebrow">FAQ</p>
+                    <h2 data-i18n="faq.title">Questions, answered.</h2>
+                    <p data-i18n="faq.lead">A few quick answers about photos, screen captures, translation and the privacy policy.</p>
+                </div>
+                <div class="faq-list">
+                    <details>
+                        <summary data-i18n="faq.q1">Do I need an account?</summary>
+                        <p data-i18n="faq.a1">No. SnapVerto works without creating an account.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq.q2">What can I translate?</summary>
+                        <p data-i18n="faq.a2">Text from a photo — such as a menu, a book page or a sign — and text from a capture of your phone screen.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq.q3">Is my photo or screen capture sent to a server?</summary>
+                        <p data-i18n="faq.a3">According to the privacy policy, screen captures, photos, recognised text and translations stay on your device during processing. They are not sent to the developer, Google’s servers or the advertising SDK. Google ML Kit may contact Google for updates or device compatibility information and send usage and performance metrics.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq.q4">Does SnapVerto need to download anything?</summary>
+                        <p data-i18n="faq.a4">A translation model may be downloaded from Google when a language needs it. Downloaded models may remain on your device for reuse.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq.q5">Can I copy the translation?</summary>
+                        <p data-i18n="faq.a5">Yes. Tap Copy to put the translation on the Android clipboard, then paste it into another app.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq.q6">Does SnapVerto show ads?</summary>
+                        <p data-i18n="faq.a6">SnapVerto may display ads through Google AdMob, as described in the privacy policy.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <div class="cta-panel">
+                    <img class="cta-icon" src="icon.png" alt="SnapVerto app icon" width="512" height="512" loading="lazy" decoding="async">
+                    <div class="cta-copy">
+                        <p class="kicker kicker-light" data-i18n="cta.eyebrow">Get the app</p>
+                        <h2 data-i18n="cta.title">Translate the text you see.</h2>
+                        <p data-i18n="cta.lead">SnapVerto for Android is available on Google Play.</p>
+                    </div>
+                    <a class="btn-play large" href="https://play.google.com/store/apps/details?id=com.devtrollo.snapverto" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.14v13.72c0 .8.87 1.3 1.56.9l11.02-6.86a1.05 1.05 0 0 0 0-1.8L9.56 4.24A1.05 1.05 0 0 0 8 5.14Z" fill="currentColor"/></svg>
+                        <span class="play-label"><small data-i18n="play.get">Get it on</small><strong>Google Play</strong></span>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand">
+                <a class="brand" href="#top" data-i18n-aria-label="brand.home" aria-label="SnapVerto – back to top">
+                    <img class="brand-icon" src="icon.png" alt="" width="38" height="38" loading="lazy" decoding="async">
+                    <span class="brand-name">Snap<span>Verto</span></span>
+                </a>
+                <p data-i18n="footer.tagline">Photo and screen text translation for Android.</p>
+            </div>
+            <nav class="footer-nav" data-i18n-aria-label="nav.aria" aria-label="Footer navigation">
+                <div>
+                    <h2 class="footer-heading" data-i18n="footer.explore">Explore</h2>
+                    <a href="#uses" data-i18n="footer.uses">Use cases</a>
+                    <a href="#how" data-i18n="footer.how">How it works</a>
+                    <a href="#privacy" data-i18n="footer.privacy">Privacy</a>
+                </div>
+                <div>
+                    <h2 class="footer-heading" data-i18n="footer.information">Information</h2>
+                    <a href="privacy.html" data-i18n="footer.policy">Privacy policy</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.devtrollo.snapverto" target="_blank" rel="noopener noreferrer">Google Play</a>
+                    <a href="mailto:devtrollo@gmail.com" data-i18n="footer.contact">Contact</a>
+                </div>
+            </nav>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 SnapVerto. <span data-i18n="footer.rights">All rights reserved.</span></p>
+            <p data-i18n="footer.trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
+        </div>
+    </footer>
 </body>
 </html>
