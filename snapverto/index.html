@@ -57,6 +57,7 @@
     }
     </script>
     <script src="lang.js" defer></script>
+    <script src="gallery.js" defer></script>
 </head>
 <body class="home">
     <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
@@ -294,6 +295,47 @@
             </div>
         </section>
 
+        <section class="section section-light gallery" id="screenshots">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker" data-i18n="screenshots.eyebrow">Gallery</p>
+                        <h2 data-i18n="screenshots.title">Screenshots</h2>
+                    </div>
+                    <p class="section-intro" data-i18n="screenshots.lead">See the home screen, text selection and a finished translation in SnapVerto.</p>
+                </div>
+
+                <ul class="screenshot-track">
+                    <li class="screenshot-item">
+                        <button class="screenshot-card" type="button" data-lightbox-src="screenshots/snapverto-1.png" data-lightbox-index="0">
+                            <img src="screenshots/snapverto-1.png" alt="SnapVerto home screen with screen and camera translation switches, Start and Stop buttons and Portuguese selected as the translation language." data-i18n-alt="screenshots.alt1" width="720" height="1280" loading="lazy" decoding="async">
+                            <span class="screenshot-zoom" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8v6M8 11h6"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                    <li class="screenshot-item">
+                        <button class="screenshot-card" type="button" data-lightbox-src="screenshots/snapverto-2.png" data-lightbox-index="1">
+                            <img src="screenshots/snapverto-2.png" alt="Selecting a text area on a captured screen in SnapVerto, with a yellow selection around the sentence about automatic source language detection." data-i18n-alt="screenshots.alt2" width="720" height="1280" loading="lazy" decoding="async">
+                            <span class="screenshot-zoom" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8v6M8 11h6"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                    <li class="screenshot-item">
+                        <button class="screenshot-card" type="button" data-lightbox-src="screenshots/snapverto-3.png" data-lightbox-index="2">
+                            <img src="screenshots/snapverto-3.png" alt="Translation result in SnapVerto showing English translated into Portuguese, with the translated sentence and a Copy button." data-i18n-alt="screenshots.alt3" width="720" height="1280" loading="lazy" decoding="async">
+                            <span class="screenshot-zoom" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M11 8v6M8 11h6"/></svg>
+                            </span>
+                        </button>
+                    </li>
+                </ul>
+
+                <p class="screenshot-hint" data-i18n="screenshots.hint">Tap a screenshot to enlarge it.</p>
+            </div>
+        </section>
+
         <section class="privacy" id="privacy">
             <div class="container privacy-grid">
                 <div>
@@ -398,5 +440,24 @@
             <p data-i18n="footer.trademark">Google Play and the Google Play logo are trademarks of Google LLC.</p>
         </div>
     </footer>
+
+    <dialog class="lightbox" id="screenshot-lightbox" aria-labelledby="lightbox-caption">
+        <button class="lightbox-close" type="button" data-lightbox-close data-i18n-aria-label="screenshots.close" aria-label="Close preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+        <div class="lightbox-inner">
+            <button class="lightbox-nav lightbox-prev" type="button" data-lightbox-prev data-i18n-aria-label="screenshots.previous" aria-label="Previous screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <figure class="lightbox-figure">
+                <img class="lightbox-image" id="lightbox-image" src="" alt="">
+                <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+                <p class="lightbox-counter" id="lightbox-counter" aria-hidden="true"></p>
+            </figure>
+            <button class="lightbox-nav lightbox-next" type="button" data-lightbox-next data-i18n-aria-label="screenshots.next" aria-label="Next screenshot">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+        </div>
+    </dialog>
 </body>
 </html>
